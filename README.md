@@ -1,1 +1,1 @@
-Primeiro projeto, na materia do curso Tópicos Específicos I. Realizando a primeira tarefa pontuada
+Primeiro projeto, na materia do curso Tópicos Específicos I. Realizando a primeira tarefa pontuada, utilizando o roteiro que o professor enviou
