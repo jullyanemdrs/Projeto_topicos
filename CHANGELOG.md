@@ -1,0 +1,3 @@
+- Implementação da feature login
+- Implementação da feature cadastro
+- Atualizações no README
